@@ -4,6 +4,7 @@
 
 - [@antoniopicone](https://github.com/antoniopicone)
 - [@audreyt](https://github.com/audreyt)
+- [@joshuaswarren](https://github.com/joshuaswarren)
 - [@mattmireles](https://github.com/mattmireles)
 - [@sharmis-tp](https://github.com/sharmis-tp)
 
